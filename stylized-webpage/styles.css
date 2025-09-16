@@ -1,0 +1,54 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.background {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-align: center;
+}
+
+.container {
+    z-index: 1;
+}
+
+.text h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.text p {
+    font-size: 1.5rem;
+}
+
+.enter {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #000;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+}
+
+.enter:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #fff;
+}
